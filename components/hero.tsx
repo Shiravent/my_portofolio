@@ -31,8 +31,11 @@ const TABS = [
       ],
       [
         S("  role", "prop"),
-        S(": "),
-        S("'Mobile & Frontend Developer'", "string"),
+        S(": ["),
+        S("'Mobile Developer'", "string"),
+        S(", "),
+        S("'Frontend Developer'", "string"),
+        S("]"),
         S(","),
       ],
       [
@@ -314,7 +317,7 @@ export default function Hero() {
 
         {/* position */}
         <p className="font-space-grostek text-[#4FD8C4] font-semibold md:text-4xl text-2xl">
-          Mobile Developer
+          Mobile Developer, Frontend Developer
         </p>
 
         <p className="text-[#726D89] text-center md:text-left mb-5 max-w-[420px] text-[15px] leading-[1.7]">
