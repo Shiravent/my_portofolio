@@ -10,7 +10,7 @@ const LINKS = [
   {
     label: "GitHub",
     value: "github.com/maouzal-pandu",
-    href: "http://github.com/maouzal-pandu",
+    href: "http://github.com/Shiravent",
     icon: FaGithub,
   },
   {
