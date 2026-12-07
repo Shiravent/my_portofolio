@@ -29,7 +29,12 @@ const TABS = [
         S("'Maouzal Pandu Laksmana Widjaya'", "string"),
         S(","),
       ],
-      [S("  role", "prop"), S(": "), S("'Mobile Developer'", "string"), S(",")],
+      [
+        S("  role", "prop"),
+        S(": "),
+        S("'Mobile & Frontend Developer'", "string"),
+        S(","),
+      ],
       [
         S("  stack", "prop"),
         S(": ["),
