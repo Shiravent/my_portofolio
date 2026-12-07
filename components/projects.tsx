@@ -11,14 +11,14 @@ const PROJECTS = [
     description:
       "An app to help track and monitor the health of pregnant women in the Balapulang subdistrict. Built with a Flutter frontend and a FastAPI + SQLAlchemy backend. Use Random Forest Classifier for predicting the risk of pregnancy complications based on user anc data.",
     tags: ["Flutter", "FastAPI", "SQLAlchemy", "GetX"],
-    codeUrl: "https://github.com/maouzal-pandu/frontend-skripsi-app",
+    codeUrl: "https://github.com/Shiravent/frontend-skripsi-app",
   },
   {
     title: "Hearth Blade",
     description:
       "A 2D action platformer game developed using the Unity Game Engine. Players navigate through challenging levels, battling enemies and overcoming obstacles to achieve their objectives.",
     tags: ["Unity Game Engine", "C#"],
-    codeUrl: "https://github.com/maouzal-pandu/Hearth_Blade",
+    codeUrl: "https://github.com/Shiravent/Hearth_Blade",
   },
   {
     title: "E-commerce mobile app for a local business",
@@ -26,28 +26,28 @@ const PROJECTS = [
       "A mobile application for a local e-commerce business, allowing users to browse products, add them to a cart, and complete purchases. Built with Codeigniter for the backend and Flutter for the frontend.",
     tags: ["Codeigniter", "Flutter", "MySQL"],
     codeUrl:
-      "https://github.com/maouzal-pandu/barito-selatan-ecommerce-mobile-application",
+      "https://github.com/Shiravent/barito-selatan-ecommerce-mobile-application",
   },
   {
     title: "Ndhalang Online",
     description:
       "A web application that provides tools for helping users learn and practice how to be a dalang. It features a collection of wayang stories, wayang characters, and interactive ndhalang to help users manage their tone. Built with Next.js for the frontend and Tailwind CSS for styling.",
     tags: ["Next.js", "React", "Tailwind CSS"],
-    codeUrl: "https://github.com/maouzal-pandu/Ndhalang-Online-NextJS",
+    codeUrl: "https://github.com/Shiravent/Ndhalang-Online-NextJS",
   },
   {
     title: "Money Tracker App",
     description:
       "A mobile application that helps users track their income and expenses, providing insights into their financial habits. Built with Flutter for the frontend and Hive Database for local data storage.",
     tags: ["Flutter", "GetX", "Hive Database"],
-    codeUrl: "https://github.com/maouzal-pandu/money-tracker",
+    codeUrl: "https://github.com/Shiravent/money-tracker",
   },
   {
     title: "Hairstyle Recommendation Mobile App",
     description:
       "A mobile application that recommends hairstyles based on user preferences and facial features. Built with Flutter for the frontend and php for the backend. Use VGG16 model for image classification to recommend suitable hairstyles.",
     tags: ["Flutter", "Firebase"],
-    codeUrl: "https://github.com/maouzal-pandu/hairstyle-recommendation-app",
+    codeUrl: "https://github.com/Shiravent/hairstyle-recommendation-app",
   },
 ];
 

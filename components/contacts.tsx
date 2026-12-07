@@ -9,7 +9,7 @@ const EMAIL = "maouzalpandu.work@gmail.com";
 const LINKS = [
   {
     label: "GitHub",
-    value: "github.com/maouzal-pandu",
+    value: "github.com/Shiravent",
     href: "http://github.com/Shiravent",
     icon: FaGithub,
   },

@@ -133,7 +133,7 @@ const TABS = [
       [
         S("  github", "prop"),
         S(": "),
-        S("'github.com/maouzal-pandu'", "string"),
+        S("'github.com/Shiravent'", "string"),
         S(","),
       ],
       [
@@ -339,7 +339,7 @@ export default function Hero() {
         {/* social */}
         <div className="flex gap-[18px]">
           {/* github  */}
-          <a href="http://github.com/maouzal-pandu" target="_blank">
+          <a href="http://github.com/Shiravent" target="_blank">
             <FaGithub
               size={19}
               className="th-icon text-[#726D89] cursor-pointer"
